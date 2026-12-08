@@ -42,3 +42,21 @@ a:hover {
 img {
     max-width: 100%;   /* photos shrink to fit the page */
 }
+/* The 3D viewer's size and the color behind your scene */
+model-viewer {
+    width: 100%;
+    height: 480px;
+    background-color: var(--background);
+}
+/* Videos fit the page, like your images */
+video {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+/* The 3D viewer's size and the color behind your scene */
+model-viewer {
+    width: 100%;
+    height: 480px;
+    background-color: var(--background);
+}
